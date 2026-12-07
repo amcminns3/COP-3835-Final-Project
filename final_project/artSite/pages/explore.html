@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Explore Media | Artist's Abode</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="main.html"><span class="wm">Artist's Abode</span><span class="tag">Publish for yourself</span></a>
+      <nav aria-label="Primary">
+        <a href="media.html">My Media</a>
+        <a href="explore.html" aria-current="page">Explore Media</a>
+        <a href="contests.html">Contests</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <main>
+       <h2 class="page-title">Explore</h2>
+      <div class="explore">
+        <aside class="filters" aria-label="Filters">
+          <h3>Genres</h3>
+          <ul>
+          <li><input type="radio" name="genre" id="g-all" checked><label class="chip" for="g-all">All genres</label></li>
+          <li><input type="radio" name="genre" id="g-informational"><label class="chip" for="g-informational">Informational</label></li>
+          <li><input type="radio" name="genre" id="g-comedy"><label class="chip" for="g-comedy">Comedy</label></li>
+          <li><input type="radio" name="genre" id="g-historical"><label class="chip" for="g-historical">Historical</label></li>
+          <li><input type="radio" name="genre" id="g-fantasy"><label class="chip" for="g-fantasy">Fantasy</label></li>
+          <li><input type="radio" name="genre" id="g-personal"><label class="chip" for="g-personal">Personal</label></li>
+          </ul>
+          <h3>Mediums</h3>
+          <ul>
+          <li><input type="radio" name="medium" id="m-all" checked><label class="chip" for="m-all">All mediums</label></li>
+          <li><input type="radio" name="medium" id="m-photography"><label class="chip" for="m-photography">Photography</label></li>
+          <li><input type="radio" name="medium" id="m-music"><label class="chip" for="m-music">Music</label></li>
+          <li><input type="radio" name="medium" id="m-writing"><label class="chip" for="m-writing">Writing</label></li>
+          <li><input type="radio" name="medium" id="m-audio"><label class="chip" for="m-audio">Audio</label></li>
+          </ul>
+        </aside>
+
+        <div>
+          <section class="inspo" aria-label="Saved items">
+            <h3>Inspo: saved and liked items</h3>
+            <div class="grid">
+            <article class="tile" data-genre="personal" data-medium="photography">
+              <span class="thumb"><img src="../images/tide.jpeg" ></span>
+              <h4>Low Tide, 6 a.m.</h4>
+              <p class="meta">Jake Gray · Personal · Photography</p>
+              <div class="row"><a class="btn ghost small" href="#c2">Open</a></div>
+            </article>
+            <article class="tile" data-genre="fantasy" data-medium="music">
+              <div class="iconbox"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-3a8 8 0 0116 0v3"/><rect x="3" y="14" width="4" height="6" rx="1"/><rect x="17" y="14" width="4" height="6" rx="1"/></svg></div>
+              <h4>Paper Boats (EP)</h4>
+              <p class="meta">Laura Brown  · Fantasy · Music</p>
+              <div class="row"><a class="btn ghost small" href="#c3">Open</a></div>
+            </article>
+            </div>
+          </section>
+
+          <h3 class="results-h">Browse all works</h3>
+          <p class="hint">Pick a genre and a medium on the left to narrow the list.</p>
+          <div id="results">
+            <div class="grid">
+            <article class="tile" data-genre="historical" data-medium="writing">
+              <div class="iconbox"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 15h6M9 18h4"/></svg></div>
+              <h4>Salt Marsh Letters</h4>
+              <p class="meta">Dana Red · Historical · Writing</p>
+              <div class="row"><a class="btn ghost small" href="#c1">Open</a></div>
+            </article>
+            <article class="tile" data-genre="personal" data-medium="photography">
+              <span class="thumb"><img src="../images/tide.jpeg" ></span>
+              <h4>Low Tide, 6 a.m.</h4>
+              <p class="meta">Jake Gray· Personal · Photography</p>
+              <div class="row"><a class="btn ghost small" href="#c2">Open</a></div>
+            </article>
+            <article class="tile" data-genre="fantasy" data-medium="music">
+              <div class="iconbox"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-3a8 8 0 0116 0v3"/><rect x="3" y="14" width="4" height="6" rx="1"/><rect x="17" y="14" width="4" height="6" rx="1"/></svg></div>
+              <h4>Paper Boats (EP)</h4>
+              <p class="meta">Laura Brown  · Fantasy · Music</p>
+              <div class="row"><a class="btn ghost small" href="#c3">Open</a></div>
+            </article>
+            <article class="tile" data-genre="comedy" data-medium="audio">
+              <div class="iconbox"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3M9 21h6"/></svg></div>
+              <h4>Why Is My Cat Like This</h4>
+              <p class="meta">Solana Blue · Comedy · Audio</p>
+              <div class="row"><a class="btn ghost small" href="#c4">Open</a></div>
+            </article>
+            <article class="tile" data-genre="informational" data-medium="writing">
+              <div class="iconbox"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 15h6M9 18h4"/></svg></div>
+              <h4>How Dye Gets Its Color</h4>
+              <p class="meta">Alyssa White · Informational · Writing</p>
+              <div class="row"><a class="btn ghost small" href="#c5">Open</a></div>
+            </article>
+            <article class="tile" data-genre="historical" data-medium="photography">
+              <span class="thumb"><img src="../images/rooftops.jpeg" ></span>
+              <h4>Rooftops of Havana</h4>
+              <p class="meta">Thomas Indigio · Historical · Photography</p>
+              <div class="row"><a class="btn ghost small" href="#c6">Open</a></div>
+            </article>
+            <article class="tile" data-genre="personal" data-medium="music">
+              <div class="iconbox"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-3a8 8 0 0116 0v3"/><rect x="3" y="14" width="4" height="6" rx="1"/><rect x="17" y="14" width="4" height="6" rx="1"/></svg></div>
+              <h4>Night Bus Sessions</h4>
+              <p class="meta">Scott Orange · Personal · Music</p>
+              <div class="row"><a class="btn ghost small" href="#c7">Open</a></div>
+            </article>
+            <article class="tile" data-genre="comedy" data-medium="writing">
+              <div class="iconbox"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 15h6M9 18h4"/></svg></div>
+              <h4>The Dragon Who Filed Taxes</h4>
+              <p class="meta">Melanie Green · Comedy · Writing</p>
+              <div class="row"><a class="btn ghost small" href="#c8">Open</a></div>
+            </article>
+            <article class="tile" data-genre="personal" data-medium="writing">
+              <div class="iconbox"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
+              <h4>Owen Violet</h4>
+              <p class="meta">Owen Violet · Personal · Writing</p>
+              <div class="row"><a class="btn ghost small" href="#c9">Open</a></div>
+            </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>Aaliyah McMinns</footer>
+  </div>
+
+  <div class="modal" id="c1" role="dialog" aria-modal="true" aria-label="Salt Marsh Letters">
+    <a class="backdrop" href="#!" aria-label="Close"></a>
+    <div class="panel-box v">
+      <a class="close" href="#!" aria-label="Close">&times;</a>
+      <h2>Salt Marsh Letters</h2>
+      <p class="by">Dana Red</p>
+      <div class="text">
+        <p>Dear Edmund,</p>
+        <p>The fog came in again before supper and stayed through the night. I kept the lamp trimmed and counted the ships by their horns. Eleven passed, none of them yours.</p>
+        <p>The marsh smells of salt and cold iron this time of year. I think of you each time the beam turns.</p>
+        <p>Yours, Clara</p>
+      </div>
+    </div>
+  </div>
+  <div class="modal" id="c2" role="dialog" aria-modal="true" aria-label="Low Tide, 6 a.m.">
+    <a class="backdrop" href="#!" aria-label="Close"></a>
+    <div class="panel-box v">
+      <a class="close" href="#!" aria-label="Close">&times;</a>
+      <h2>Low Tide, 6 a.m.</h2>
+      <p class="by">Jake Gray · Shot on a cold morning at the end of the pier, handheld, no edits.</p>
+      <div class="big"><img src="../images/tide.jpeg" ></div>
+    </div>
+  </div>
+  <div class="modal" id="c3" role="dialog" aria-modal="true" aria-label="Paper Boats (EP)">
+    <a class="backdrop" href="#!" aria-label="Close"></a>
+    <div class="panel-box v">
+      <a class="close" href="#!" aria-label="Close">&times;</a>
+      <h2>Paper Boats (EP)</h2>
+      <p class="by">Laura Brown · Four slow tracks built around a detuned upright piano.</p>
+      <audio controls preload="none" src="audio/"></audio>
+    </div>
+  </div>
+  <div class="modal" id="c4" role="dialog" aria-modal="true" aria-label="Why Is My Cat Like This">
+    <a class="backdrop" href="#!" aria-label="Close"></a>
+    <div class="panel-box v">
+      <a class="close" href="#!" aria-label="Close">&times;</a>
+      <h2>Why Is My Cat Like This</h2>
+      <p class="by">Solana Blue · A 12 minute audio sketch about a cat with a very busy schedule.</p>
+      <audio controls preload="none" src="audio/"></audio>
+    </div>
+  </div>
+  <div class="modal" id="c5" role="dialog" aria-modal="true" aria-label="How Dye Gets Its Color">
+    <a class="backdrop" href="#!" aria-label="Close"></a>
+    <div class="panel-box v">
+      <a class="close" href="#!" aria-label="Close">&times;</a>
+      <h2>How Dye Gets Its Color</h2>
+      <p class="by">Alyssa White</p>
+      <div class="text">
+        <p>Indigo is odd among dyes. The plant leaf holds a colorless compound, and the blue only appears when cloth leaves the vat and meets air.</p>
+        <p>Madder works differently. The red comes from compounds in the root, and the metal salt you choose as a mordant decides whether you get brick, rose or a muddy brown.</p>
+      </div>
+    </div>
+  </div>
+  <div class="modal" id="c6" role="dialog" aria-modal="true" aria-label="Rooftops of Havana">
+    <a class="backdrop" href="#!" aria-label="Close"></a>
+    <div class="panel-box v">
+      <a class="close" href="#!" aria-label="Close">&times;</a>
+      <h2>Rooftops of Havana</h2>
+      <p class="by">Thomas Indigo · Evening light on a crowded skyline. Medium format scan.</p>
+      <div class="big"><img src="../images/rooftops.jpeg" ></div>
+    </div>
+  </div>
+  <div class="modal" id="c7" role="dialog" aria-modal="true" aria-label="Night Bus Sessions">
+    <a class="backdrop" href="#!" aria-label="Close"></a>
+    <div class="panel-box v">
+      <a class="close" href="#!" aria-label="Close">&times;</a>
+      <h2>Night Bus Sessions</h2>
+      <p class="by">Scott Oragne · Field recordings and guitar loops captured on the last bus home.</p>
+      <audio controls preload="none" src="audio/"></audio>
+    </div>
+  </div>
+  <div class="modal" id="c8" role="dialog" aria-modal="true" aria-label="The Dragon Who Filed Taxes">
+    <a class="backdrop" href="#!" aria-label="Close"></a>
+    <div class="panel-box v">
+      <a class="close" href="#!" aria-label="Close">&times;</a>
+      <h2>The Dragon Who Filed Taxes</h2>
+      <p class="by">Melanie Green</p>
+      <div class="text">
+        <p>"I dont like doing taxes"</p>
+        <p>"But someone has to do it".</p>
+        <p>lol</p>
+      </div>
+    </div>
+  </div>
+  <div class="modal" id="c9" role="dialog" aria-modal="true" aria-label="Owen Violet">
+    <a class="backdrop" href="#!" aria-label="Close"></a>
+    <div class="panel-box v">
+      <a class="close" href="#!" aria-label="Close">&times;</a>
+      <h2>Owen Violet</h2>
+      <p class="by">Artist page</p>
+      <div class="text">
+        <p>Owen Violet makes small-run zines and linocut prints from a shared studio. Current projects include a monthly zine of neighborhood maps and a series of botanical prints.</p>
+        <p>Work on this page: Studio Notes: Linocut, Map Zine No. 4, and Botanical Series.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
